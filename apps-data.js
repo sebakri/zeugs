@@ -56,5 +56,14 @@ window.ZEUGS_APPS = [
     icon: "assets/sweep.png",
     status: "Not released yet",
     released: false
+  },
+  {
+    name: "clock",
+    slug: "clock",
+    assetUrlTemplate: "https://github.com/sebakri/zeugs/releases/download/clock-v{version}/Clock_{version}_universal.dmg",
+    description: "A local time tracker for you and for AI agents.",
+    icon: "assets/clock.png",
+    status: "Not released yet",
+    released: false
   }
 ];
