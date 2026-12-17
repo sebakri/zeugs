@@ -11,7 +11,7 @@ window.ZEUGS_APPS = [
     releaseUrl: "https://github.com/sebakri/zeugs/releases",
     downloadLabel: "Download for macOS",
     detail: "Universal DMG",
-    version: "0.3.0"
+    version: "0.4.0"
   },
   {
     name: "Table",
@@ -24,7 +24,7 @@ window.ZEUGS_APPS = [
     releaseUrl: "https://github.com/sebakri/zeugs/releases",
     downloadLabel: "Download for macOS",
     detail: "Universal DMG",
-    version: "0.1.0"
+    version: "0.2.0"
   },
   {
     name: "pdf",
@@ -32,8 +32,12 @@ window.ZEUGS_APPS = [
     assetUrlTemplate: "https://github.com/sebakri/zeugs/releases/download/pdf-v{version}/Pdf_{version}_universal.dmg",
     description: "A lightweight PDF editor.",
     icon: "assets/pdf.png",
-    status: "Not released yet",
-    released: false
+    status: "Available",
+    released: true,
+    releaseUrl: "https://github.com/sebakri/zeugs/releases",
+    downloadLabel: "Download for macOS",
+    detail: "Universal DMG",
+    version: "0.1.0"
   },
   {
     name: "note",
