@@ -50,7 +50,7 @@ window.ZEUGS_APPS = [
     releaseUrl: "https://github.com/sebakri/zeugs/releases",
     downloadLabel: "Download for macOS",
     detail: "Universal DMG",
-    version: "0.3.0"
+    version: "0.4.0"
   },
   {
     name: "sweep",
